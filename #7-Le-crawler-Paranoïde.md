@@ -116,7 +116,7 @@ J'ai pas bien compris comment fonctionnait leur mise en cache : le site génère
 
 [[https://github.com/samuelhackwill/news/blob/main/media/imessages.gif]]
 
-pis là aussi ça marche bien (imessages)
+_pis là aussi ça marche bien (imessages)_
 
 Quoi qu'il en soit il me reste du chemin à parcourir pour que mes sites soit accessibles à toutes tous, et qu'ils soient bien référencés par dessus le marché.
 
