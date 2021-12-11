@@ -3,7 +3,7 @@ Bonjour à toutes et à tous, c'est le septième numéro de la newsletter soi-di
 _temps de lecture : une douzaine de minutes._
 
 
-### 1. On a gagné 75K
+## 1. On a gagné 75K
 la dernière fois (c'était en novembre 2020), je vous avais proposé de participer à une sorte de [sondage amateur](https://news.shh.ovh/7) sur les revenus que vous aviez perçus en mars, avril et mai 2020, au moment où les premières mesures d’interdiction de déplacement étaient mises en place en Europe occidentale (le "confinement"). En total, si on suppose que les personnes qui ont répondu au sondage sont de bonne foi, nous avons gagné 75.171 EUROS sur cette période. Si on divise cette somme par le nombre de personnes qui ont répondu (a priori 19), on arrive à 3956 EUROS, soit 1318 EUROS par personne et par mois.
 
 ce que ces chiffres m'évoquent :
@@ -17,7 +17,7 @@ ce que ces chiffres m'évoquent :
 merci à celles ceux qui se sont prêtées à l'expérience. En conclusion, je vous propose de visiter ce [site web](https://neal.fun/printing-money/) fait par Neal Agarwal que j'avais vu passer jadis (ça prend 3 minutes).
 
 
-### 2. Cuisine traditionnelle de Savoie
+## 2. Cuisine traditionnelle de Savoie
 dans le dernier numéro, j'avais différé mon envie de vous parler d'un monde merveilleux découvert à l'occasion de la fabrication du [site de ma BD](https://bdval.shh.ovh) : il s'agit de quelque chose qu'on appelle le SEO. Je vais vous raconter ici, en deux parties (une théorique et une pratique), ma rencontre avec cette discipline.
 
 SEO, ça veut dire Search (recherche) Engine (moteur) Optimisation (optimisation). Ça désigne un champ de l'activité humaine qui consiste à séduire les algorithmes des moteurs de recherche (comme Google) afin que ces derniers favorisent un site plutôt qu'un autre dans les résultats de recherche.
@@ -71,7 +71,7 @@ Ce genre de pratique, le "Spamdexing" (spam + indexing), repose sur le fait qu'u
  
 
 
-### 3. Le crawler paranoïde
+## 3. Le crawler paranoïde
 De mon côté, j'ai plutôt pratiqué une forme de "white hat" SEO, qui consiste simplement à bien organiser son code pour qu'il soit correctement analysé par les robots de google et les autres crawlers (un crawler c'est juste un robot qui se ballade sur le web. on parle aussi de bot, spider, scraper, etc). C'est une bonne chose à faire quand on est webmestre, pas seulement pour améliorer son référencement, mais aussi parce que c'est bon pour l'accessibilité. En effet, les yeux ne sont pas les seuls outils qui sont utilisés pour consulter des informations sur le web : les personnes malvoyantes, par exemple, utilisent des liseuses, qui interprètent le code de votre site web pour le lire à voix haute; Il y a également des internautes pointilleux qui refusent d'utiliser certaines technologies sur leur ordinateur (cookies, javascript, etc.), et qui lisent directement le code HTML des sites web qu'ils consultent. Donc il est important de bien écrire et de bien organiser son code : même si c'est invisible aux yeux de la personne lamba, un crawler ou une liseuse risquent d'y trébucher, avec des conséquences très réelles (notamment sur des questions de référencement, ou, pire, comme on vient le voir, d'accessibilité).
 
 Ce qui m'a initialement ouvert les yeux sur le fait que mes sites étaient mal optimisés pour les différents crawlers susceptibles d'arriver chez moi, c'est ça :
@@ -121,7 +121,7 @@ _pis là aussi ça marche bien (imessages)_
 Quoi qu'il en soit il me reste du chemin à parcourir pour que mes sites soit accessibles à toutes tous, et qu'ils soient bien référencés par dessus le marché.
 
 
-### 4. Le tiret du six (mon spectacle là)
+## 4. Le tiret du six (mon spectacle là)
 coucouuu ben on est contents parce que ça y est on a une date de première :
 ça va se faire les 20 & 21 Novembre aux Subsistances, à Lyon! yiiiiyiyiyiyiyiyiyyiyi!
 venez si vous avez envie, ça va être sympa. bon tout ça dans l'hypothèse où la situation sanitaire le permet, bien évidemment.
@@ -133,7 +133,7 @@ ah et aussi, on va fabriquer la scéno du spectac' avec Jacob en Juillet (au Cha
 Jacob et son (superbe) prototype de bureau en carton pour le tiret du six. C'était dans le cadre du workshop "OPEN-SPACE CARTON" qu'on a donné en deux temps pour les gros.ses boss de l'école d'art du calaisis, et où on a commencé à bosser sur la scéno du tiret du six.
 
 
-### 5. Les projets des copains copines
+## 5. Les projets des copains copines
 Ces derniers temps j'ai aussi suivi Mathilde (Maillard) en résidence à Courtrai pour notre projet d'application de rencontre, et en tournée au Centre Wallonie-Bruxelles (à Paris), ce qui était incongru (vu les circonstances) mais très stimulant comme toujours. On a aussi été invitées à la Cambre par Pierre Huyghebaert pour donner un workshop à ses étudiant.e.s en typographie, dont une restitution sera faite vendredi prochain (ça implique un laser géant), avis aux amateurs.trices. Enfin, j'ai aussi vendu mon premier site web pour 100 euros, c'était pas assez cher mais ça m'a fait plaisir et ma cliente était super. Pis j'ai fait d'autres trucs, comme par exemple avoir le SARS-COV-2 (I don't recommend, une étoile sur cinq).
 
 
