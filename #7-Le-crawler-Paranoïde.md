@@ -76,7 +76,6 @@ De mon côté, j'ai plutôt pratiqué une forme de "white hat" SEO, qui consiste
 Ce qui m'a initialement ouvert les yeux sur le fait que mes sites étaient mal optimisés pour les différents crawlers susceptibles d'arriver chez moi, c'est ça :
 
 
-
 coucou Montréal!
 
 ça, c'est une capture d'écran d'un post Facebook (assez ancien), où je publie un lien vers un de mes sites. En dessous du post, un commentaire de Marine (Thévenet), ma camarade à l'amicale de production, qui a organisé l'évènement dans le cadre duquel j'avais fait ce flyer (merci Marine! <3), où elle rajoute très gentiment un aperçu de mon site web (une capture d'écran qu'elle a faite elle-même et soigneusement recadré sur son propre ordinateur), pour pallier au fait que le post était initialement sans image (et donc pas très invitant). J'attire votre attention sur les trois petits points par lesquels Marine termine son message, très certainement trois petits points de frustration face à un crawler obtus refusant de scraper mon site web.
