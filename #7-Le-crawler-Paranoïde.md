@@ -26,12 +26,15 @@ Je recommence : admettons que vous ayez un site. Vous avez envie bien sûr que G
 
 le taux de CTR en fonction de la position d'une page dans la SERP sont les suivants :
 
-    autour de 30% pour le site qui arrive en première position (donc 30% des gens qui ont tapé "cuisine traditionnelle de savoie" cliquent ensuite sur le lien tout en haut de la SERP)
-    autour de 25% pour le site qui arrive en deuxième position
-    autour de 15% pour les sites arrivant entre la 3e et 5e position
+> autour de 30% pour le site qui arrive en première position (donc 30% des gens qui ont tapé "cuisine traditionnelle de savoie" cliquent ensuite sur le lien tout en haut de la SERP)
 
-    autour de 5% pour les sites arrivant entre la 5e et 10e position
-    moins de 1% pour les sites arrivant à partir de la 2e page (>10e position)
+> autour de 25% pour le site qui arrive en deuxième position
+
+> autour de 15% pour les sites arrivant entre la 3e et 5e position
+
+> autour de 5% pour les sites arrivant entre la 5e et 10e position
+
+> moins de 1% pour les sites arrivant à partir de la 2e page (>10e position)
 
 [source1](https://backlinko.com/google-ctr-stats), [source2](https://www.advancedwebranking.com/ctrstudy/) .
 
@@ -44,17 +47,14 @@ Donc on est en 2011, et c'est une boite américaine, J.C. Penney (l'équivalant 
 >Prétendez un instant que vous êtes Google. Quelqu'un tape le mot "Jupe" et appuie sur la touche entrée. Parmi toutes les possibilités, quel devrait être le premier résultat? Le site des Galeries Lafayette* par exemple. Ou peut-être celui d'une enseigne spécialisée, comme Pimkie, ou Gap. Enfin, on pourrait aussi imaginer une entrée de Wikipédia sur l'histoire de la mode.
 
 >OK, même question pour "linge de lit". IKEA semble être un bon candidat, ou peut être La Redoute? Ou encore la section textile d'Amazon?
-
 >et pour "Tapis de sol"?
-
-     
-
 >[...]
 
 >On pourrait imaginer des dizaines de candidats pour chacune de ces requêtes. Cependant, ces derniers temps, avec une régularité troublante, un seul nom semblait toujours se placer en première position dans les résultats de recherche : J.C. Penney.
 
 >Cette enseigne était systématiquement mise en avant, à la défaveur de millions d'autres sites, et pas seulement pour des recherches à propos de "jupes", "linge de lit" ou "tapis de sol" : durant des mois, c'était le cas également pour les requêtes suivantes : "jean slim", "décoration d'intérieur", "couettes", "mobilier", ainsi que des dizaines d'autres mots-clé, allant du plus générique ("nappe") au plus spécifique (comme par exemple "rideaux à oeillets").
-\*j'ai "francisé" toutes les marques lol
+
+\*_j'ai "francisé" toutes les marques lol_
 
 
 Donc il se trouve que ce que l'entreprise de SEO avait fait, c'est qu'elle avait indirectement payé des gens pour ajouter à leurs sites des hyperliens pointant vers le site de J.C. Penney, ce qui fait qu'on pouvait retrouver des mots comme "robe de soirée", "petite robe noire", "robe casual" (dirigeant tous vers le site de J.C. Penney) sur quelque 2000 sites n'ayant absolument rien à voir avec des articles textiles: nuclear.engineeringaddict.com, bulgariapropertyportal.com, casino-focus.com. Et là on parle de 2000 sites, mais c'est juste pour des requêtes à propos de robes de soirées, sachant que le catalogue de J.C. Penney comprend des milliers de références (juste pour donner une idée de l'ampleur de la manœuvre).
@@ -65,8 +65,9 @@ On a retrouvé des liens vers la rubrique "Robes" de J.C. Penney sur des sites m
  
 Ce genre de pratique, le "Spamdexing" (spam + indexing), repose sur le fait qu'une des "règles" que Google utilise pour ranger le web, c'est que plus un site est cité par d'autres sites, plus ils est considéré comme "populaire", ou pour le dire autrement, plus on considère qu'il fait autorité sur un sujet, et donc, meilleur est son classement dans les résultats de recherche (c'est un principe inspiré par les indices de citation utilisés dans le monde académique). La stratégie utilisée par l'agence de SEO embauchée par J.C. Penney exploitait (grossièrement) ce principe. Google s'en est rendu compte et est manuellement intervenu sur les résultats de recherche afin de "punir" l'entreprise en la rangeant tout au fond du tiroir.
 
->à 7 heures du matin heure locale, J.C. Penney était encore en 1e position pour la requête "valises Samsonite". Deux heures plus tard, le site n'était plus qu'en 71e place.
+> à 7 heures du matin heure locale, J.C. Penney était encore en 1e position pour la requête "valises Samsonite". 
 
+> Deux heures plus tard, le site n'était plus qu'en 71e place.
  
 
 
@@ -75,62 +76,64 @@ De mon côté, j'ai plutôt pratiqué une forme de "white hat" SEO, qui consiste
 
 Ce qui m'a initialement ouvert les yeux sur le fait que mes sites étaient mal optimisés pour les différents crawlers susceptibles d'arriver chez moi, c'est ça :
 
+[[https://github.com/samuelhackwill/news/blob/main/media/Capture.PNG]]
 
-coucou Montréal!
+_coucou Montréal!_
 
 ça, c'est une capture d'écran d'un post Facebook (assez ancien), où je publie un lien vers un de mes sites. En dessous du post, un commentaire de Marine (Thévenet), ma camarade à l'amicale de production, qui a organisé l'évènement dans le cadre duquel j'avais fait ce flyer (merci Marine! <3), où elle rajoute très gentiment un aperçu de mon site web (une capture d'écran qu'elle a faite elle-même et soigneusement recadré sur son propre ordinateur), pour pallier au fait que le post était initialement sans image (et donc pas très invitant). J'attire votre attention sur les trois petits points par lesquels Marine termine son message, très certainement trois petits points de frustration face à un crawler obtus refusant de scraper mon site web.
 
-no fetch.gif
-la même chose du point de vue de l'auteur, impuissant face à la technologie.
+[[https://github.com/samuelhackwill/news/blob/main/media/no%20fetch.gif]]
 
-Ce qui se passe quand on colle un lien dans la petite fenêtre "Créer une publication" que Facebook met à notre disposition pour son propre enrichissement et pour l'édification de l'humanité, comme dans le GIF ci-dessus, c'est qu'un petit robot fabriqué par eux court visiter le site en question pour y récupérer plusieurs informations : le nom du site, un petit texte résumant ce qu'on va y trouver, ainsi qu'une image. Dans le cas de mes sites, qui sont souvent écrits entièrement en SVG (le SVG, pour Scalable Vector Graphics, est un langage informatique, mais pas le plus courant sur le web ; en tout cas pas à l'échelle où je l'utilise), le petit robot s'enlisait dans la boue en arrivant dans ce loir-et-cher qu'est mon code, et était incapable de ramener grand chose à Facebook, à part un petit bout (boue) de texte, dans le cas du GIF ci-dessus, pour https://shh.ovh : "YO C'EST SAMUEL HACKWILL", mais pas d'image néanmoins (le plus important
+_la même chose du point de vue de l'auteur, impuissant face à la technologie._
+
+Ce qui se passe quand on colle un lien dans la petite fenêtre "Créer une publication" que Facebook met à notre disposition pour son propre enrichissement et pour l'édification de l'humanité, comme dans le GIF ci-dessus, c'est qu'un petit robot fabriqué par eux court visiter le site en question pour y récupérer plusieurs informations : le nom du site, un petit texte résumant ce qu'on va y trouver, ainsi qu'une image. Dans le cas de mes sites, qui sont souvent écrits entièrement en SVG (le SVG, pour Scalable Vector Graphics, est un langage informatique, mais pas le plus courant sur le web ; en tout cas pas à l'échelle où je l'utilise), le petit robot s'enlisait dans la boue en arrivant dans ce loir-et-cher qu'est mon code, et était incapable de ramener grand chose à Facebook, à part un petit bout (boue) de texte, dans le cas du GIF ci-dessus, pour https://shh.ovh : "YO C'EST SAMUEL HACKWILL", mais pas d'image néanmoins.
 
 Pour le site de ma BD, j'ai mis en place une autre architecture et j'ai écrit tout un bordel pour dérouler le tapis rouge aux crawlers de nos amis. Mon objectif était simple : je voulais qu'ils puissent récupérer un aperçu de ma BD quand quelqu'un publiait un lien vers mon site sur un réseau social ou ailleurs, et que cet aperçu corresponde à la page en train d'être actuellement lue par cette personne.
 
 
-ssr.PNG
+[[https://github.com/samuelhackwill/news/blob/main/media/ssr.PNG]]
 
-un aperçu des vignettes que j'ai recadrées à la main, planche après planche, tout ça pour des yeux non-humains.
+_un aperçu des vignettes que j'ai recadrées à la main, planche après planche, tout ça pour des yeux non-humains._
 
 Je vais pas rentrer dans les détails mais c'était assez laborieux, j'ai bien passé une semaine à rien comprendre à la vie, parce que notamment ce qui était difficile c'est que contrairement à un site web que je peux prototyper et tester en "local" (c'est à dire sur mon bon vieux laptop), dans ce cas précis je devais "déployer", c'est à dire envoyer mon application web à mon serveur après chaque petite modification pour que les crawlers puissent venir s'y prendre les pieds dans le tapis. C'était pénible parce que, comme je ne savais pas trop ce que je faisais, j'ai essayé plein de trucs avec des pauses de 3-4 minutes à chaque fois pour attendre que l'application arrive sur mon serveur.
 
-impatient.png
+[[https://github.com/samuelhackwill/news/blob/main/media/impatient.png]]
 
-un petit extrait de mon code où se lit la panique : dans l'ordre, je CRIE dans ma console, puis j'avoue que je comprends pas ce que je suis en train de faire, avant d'insulter les employés talentueux (quoique moralement égarés) de Facebook.
+_un petit extrait de mon code où se lit la panique : dans l'ordre, je CRIE dans ma console, puis j'avoue que je comprends pas ce que je suis en train de faire, avant d'insulter les employés talentueux (quoique moralement égarés) de Facebook._
 
 Je suis arrivé assez vite à un résultat pour les crawlers de twitter, d'apple (le crawler d'imessages, qui génère un aperçu du site web quand il est partagé par texto), de signal, de telegram ; mais celui de Facebook m'a donné du fil à retordre :
 
-good fetch.gif
+[[https://github.com/samuelhackwill/news/blob/main/media/good%20fetch.gif]]
 
-victoire! kind of.
+_victoire! kind of._
 
 J'ai pas bien compris comment fonctionnait leur mise en cache : le site génère toujours le même aperçu, quelle que soit la page de ma bd qui est partagée. J'ai fini par jeter l'éponge en me disant que c'était peut être plus lié à Facebook qu'à mon code, dans la mesure où je crois qu'ils essayent de luter contre la désinformation, qui peut passer par une manipulation de l'aperçu d'un lien (tu cliques sur un site avec une image de pomme mais tu tombes sur un site où il y a des bananes), ce qu'essentiellement je pourrais faire, vu la technique que j'utilise pour interagir avec les crawlers (je vais pas rentrer dans les détails, mais ma méthode s'apparente un peu à une technique borderline qui s'appelle le cloaking, et c'est possible que ça rende le crawler de Facebook paranoïaque).
 
-signal.gif
+[[https://github.com/samuelhackwill/news/blob/main/media/signal.gif]]
 
 ça marche bien (signal), on voit que l'aperçu change en fonction de l'URL
 
 
-imessages.gif
+[[https://github.com/samuelhackwill/news/blob/main/media/imessages.gif]]
 
 pis là aussi ça marche bien (imessages)
 
 Quoi qu'il en soit il me reste du chemin à parcourir pour que mes sites soit accessibles à toutes tous, et qu'ils soient bien référencés par dessus le marché.
 
 
-4. Le tiret du six (mon spectacle là)
+### 4. Le tiret du six (mon spectacle là)
 coucouuu ben on est contents parce que ça y est on a une date de première :
 ça va se faire les 20 & 21 Novembre aux Subsistances, à Lyon! yiiiiyiyiyiyiyiyiyyiyi!
 venez si vous avez envie, ça va être sympa. bon tout ça dans l'hypothèse où la situation sanitaire le permet, bien évidemment.
 
 ah et aussi, on va fabriquer la scéno du spectac' avec Jacob en Juillet (au Channel, Calais), et on est en train d'essayer de récupérer des vieux laptops : si d'aventure vous en avez chez vous dont vous auriez envie de vous débarrasser, faites moi signe, ça m'intéresse beaucoup. (dans l'idée, faut qu'ils fonctionnent et n'aient pas plus de 10 ans).
 
-jo.jpg
+[[https://github.com/samuelhackwill/news/blob/main/media/jo.jpg]]
 
 Jacob et son (superbe) prototype de bureau en carton pour le tiret du six. C'était dans le cadre du workshop "OPEN-SPACE CARTON" qu'on a donné en deux temps pour les gros.ses boss de l'école d'art du calaisis, et où on a commencé à bosser sur la scéno du tiret du six.
 
 
-5. Les projets des copains copines
+### 5. Les projets des copains copines
 Ces derniers temps j'ai aussi suivi Mathilde (Maillard) en résidence à Courtrai pour notre projet d'application de rencontre, et en tournée au Centre Wallonie-Bruxelles (à Paris), ce qui était incongru (vu les circonstances) mais très stimulant comme toujours. On a aussi été invitées à la Cambre par Pierre Huyghebaert pour donner un workshop à ses étudiant.e.s en typographie, dont une restitution sera faite vendredi prochain (ça implique un laser géant), avis aux amateurs.trices. Enfin, j'ai aussi vendu mon premier site web pour 100 euros, c'était pas assez cher mais ça m'a fait plaisir et ma cliente était super. Pis j'ai fait d'autres trucs, comme par exemple avoir le SARS-COV-2 (I don't recommend, une étoile sur cinq).
 
 
