@@ -76,13 +76,13 @@ De mon côté, j'ai plutôt pratiqué une forme de "white hat" SEO, qui consiste
 
 Ce qui m'a initialement ouvert les yeux sur le fait que mes sites étaient mal optimisés pour les différents crawlers susceptibles d'arriver chez moi, c'est ça :
 
-[[https://github.com/samuelhackwill/news/blob/main/media/Capture.PNG]]
+[[https://github.com/samuelhackwill/news/blob/main/media/7/Capture.PNG]]
 
 _coucou Montréal!_
 
 ça, c'est une capture d'écran d'un post Facebook (assez ancien), où je publie un lien vers un de mes sites. En dessous du post, un commentaire de Marine (Thévenet), ma camarade à l'amicale de production, qui a organisé l'évènement dans le cadre duquel j'avais fait ce flyer (merci Marine! <3), où elle rajoute très gentiment un aperçu de mon site web (une capture d'écran qu'elle a faite elle-même et soigneusement recadré sur son propre ordinateur), pour pallier au fait que le post était initialement sans image (et donc pas très invitant). J'attire votre attention sur les trois petits points par lesquels Marine termine son message, très certainement trois petits points de frustration face à un crawler obtus refusant de scraper mon site web.
 
-[[https://github.com/samuelhackwill/news/blob/main/media/no%20fetch.gif]]
+[[https://github.com/samuelhackwill/news/blob/main/media/7/no%20fetch.gif]]
 
 _la même chose du point de vue de l'auteur, impuissant face à la technologie._
 
@@ -91,30 +91,30 @@ Ce qui se passe quand on colle un lien dans la petite fenêtre "Créer une publi
 Pour le site de ma BD, j'ai mis en place une autre architecture et j'ai écrit tout un bordel pour dérouler le tapis rouge aux crawlers de nos amis. Mon objectif était simple : je voulais qu'ils puissent récupérer un aperçu de ma BD quand quelqu'un publiait un lien vers mon site sur un réseau social ou ailleurs, et que cet aperçu corresponde à la page en train d'être actuellement lue par cette personne.
 
 
-[[https://github.com/samuelhackwill/news/blob/main/media/ssr.PNG]]
+[[https://github.com/samuelhackwill/news/blob/main/media/7/ssr.PNG]]
 
 _un aperçu des vignettes que j'ai recadrées à la main, planche après planche, tout ça pour des yeux non-humains._
 
 Je vais pas rentrer dans les détails mais c'était assez laborieux, j'ai bien passé une semaine à rien comprendre à la vie, parce que notamment ce qui était difficile c'est que contrairement à un site web que je peux prototyper et tester en "local" (c'est à dire sur mon bon vieux laptop), dans ce cas précis je devais "déployer", c'est à dire envoyer mon application web à mon serveur après chaque petite modification pour que les crawlers puissent venir s'y prendre les pieds dans le tapis. C'était pénible parce que, comme je ne savais pas trop ce que je faisais, j'ai essayé plein de trucs avec des pauses de 3-4 minutes à chaque fois pour attendre que l'application arrive sur mon serveur.
 
-[[https://github.com/samuelhackwill/news/blob/main/media/impatient.png]]
+[[https://github.com/samuelhackwill/news/blob/main/media/7/impatient.png]]
 
 _un petit extrait de mon code où se lit la panique : dans l'ordre, je CRIE dans ma console, puis j'avoue que je comprends pas ce que je suis en train de faire, avant d'insulter les employés talentueux (quoique moralement égarés) de Facebook._
 
 Je suis arrivé assez vite à un résultat pour les crawlers de twitter, d'apple (le crawler d'imessages, qui génère un aperçu du site web quand il est partagé par texto), de signal, de telegram ; mais celui de Facebook m'a donné du fil à retordre :
 
-[[https://github.com/samuelhackwill/news/blob/main/media/good%20fetch.gif]]
+[[https://github.com/samuelhackwill/news/blob/main/media/7/good%20fetch.gif]]
 
 _victoire! kind of._
 
 J'ai pas bien compris comment fonctionnait leur mise en cache : le site génère toujours le même aperçu, quelle que soit la page de ma bd qui est partagée. J'ai fini par jeter l'éponge en me disant que c'était peut être plus lié à Facebook qu'à mon code, dans la mesure où je crois qu'ils essayent de luter contre la désinformation, qui peut passer par une manipulation de l'aperçu d'un lien (tu cliques sur un site avec une image de pomme mais tu tombes sur un site où il y a des bananes), ce qu'essentiellement je pourrais faire, vu la technique que j'utilise pour interagir avec les crawlers (je vais pas rentrer dans les détails, mais ma méthode s'apparente un peu à une technique borderline qui s'appelle le cloaking, et c'est possible que ça rende le crawler de Facebook paranoïaque).
 
-[[https://github.com/samuelhackwill/news/blob/main/media/signal.gif]]
+[[https://github.com/samuelhackwill/news/blob/main/media/7/signal.gif]]
 
 ça marche bien (signal), on voit que l'aperçu change en fonction de l'URL
 
 
-[[https://github.com/samuelhackwill/news/blob/main/media/imessages.gif]]
+[[https://github.com/samuelhackwill/news/blob/main/media/7/imessages.gif]]
 
 _pis là aussi ça marche bien (imessages)_
 
@@ -128,7 +128,7 @@ venez si vous avez envie, ça va être sympa. bon tout ça dans l'hypothèse où
 
 ah et aussi, on va fabriquer la scéno du spectac' avec Jacob en Juillet (au Channel, Calais), et on est en train d'essayer de récupérer des vieux laptops : si d'aventure vous en avez chez vous dont vous auriez envie de vous débarrasser, faites moi signe, ça m'intéresse beaucoup. (dans l'idée, faut qu'ils fonctionnent et n'aient pas plus de 10 ans).
 
-[[https://github.com/samuelhackwill/news/blob/main/media/jo.jpg]]
+[[https://github.com/samuelhackwill/news/blob/main/media/7/jo.jpg]]
 
 Jacob et son (superbe) prototype de bureau en carton pour le tiret du six. C'était dans le cadre du workshop "OPEN-SPACE CARTON" qu'on a donné en deux temps pour les gros.ses boss de l'école d'art du calaisis, et où on a commencé à bosser sur la scéno du tiret du six.
 
