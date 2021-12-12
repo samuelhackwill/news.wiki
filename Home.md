@@ -1,1 +1,1 @@
-Welcome to the news wiki!
+Bonjour, vous trouverez ici une archive des numéros passés de la newsletter soi-disant semestrielle de [https://shh.ovh](Samuel Hackwill).
