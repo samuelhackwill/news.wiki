@@ -55,4 +55,4 @@ Comme on le voit partout, l'humanité toujours à la pointe de l'ambition pour r
 
 **\*3** Mais bon personne ne vous oblige à utiliser une adresse mail avec votre vrai nom n'est-ce-pas ; même si bien sûr ça ne suffit pas pas à garantir l'anonymat, le pseudonymat peut être relativement efficace dans certains cas pour protéger son intimité en ligne - par exemple quand on s'inscrit sur wikipedia on est encouragé à ne pas utiliser son vrai nom pour éviter de s'exposer à des chantages ou pressions "dans la vie réelle", vu que votre vrai nom il est peut-être dans le bottin, avec votre adresse en dessous.
 
-[[https://github.com/samuelhackwill/news/blob/media/4/IMG_0881.JPG]]
+[[https://github.com/samuelhackwill/news/blob/main/media/4/IMG_0881.JPG]]
