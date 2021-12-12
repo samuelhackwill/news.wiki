@@ -12,7 +12,7 @@ Qu’est ce que j’ai fait depuis février en gros ehm
 
 
 
-> OTLPUFRALR (octobre ‘16>février […] avril>mai)
+## OTLPUFRALR (octobre ‘16>février […] avril>mai)
 
 [[https://github.com/samuelhackwill/news/blob/main/media/2/phenix.png]]
 
@@ -22,7 +22,7 @@ mine de rien dernièrement j’ai pas mal bossé sur on traversera le pont une f
 
 
 
-> LA BIENNALE DE SINTHÉ (mars)
+## LA BIENNALE DE SINTHÉ (mars)
 
 [[https://github.com/samuelhackwill/news/blob/main/media/2/bid19.png]]
 
@@ -38,7 +38,7 @@ en mars j’étais guide pour le compte de la biennale de design de Saint-Étien
 (en PJ : pendant la biennale, deux étudiantes de l'école - Mathilde Segonds et Suzanne Moreau - ont monté une webradio à laquelle on a été invités avec Jacob pour parler de notre travail de médiation. Ça dure 10 minutes environ)
 
 
-> LES FORÊTS (decembre, juin)
+## LES FORÊTS (decembre, juin)
 
 [[https://github.com/samuelhackwill/news/blob/main/media/2/lehavre0.png]]
 
