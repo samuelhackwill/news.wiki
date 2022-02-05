@@ -59,7 +59,7 @@ Aussi je vous préviens que j'ai eu la flemme de mettre en place la moindre règ
 pour répondre au sondage ou juste mater les résultats, c'est ici
 	
 	
-	
+[[https://github.com/samuelhackwill/news/blob/main/media/6/stats.png]]
 	
 
 	
@@ -74,17 +74,33 @@ Et alors tel Ben Siesta, je me suis senti coupable de la sécurité relative don
 
 Puis les mesures d'interdiction de déplacement ont été levées. Et très vite il est devenu clair que l’opportunité intellectuelle de bien regarder en face comment notre société avait réagi à la présence du danger (c'est-à-dire comme ça) a été refermée aussitôt que possible, l'urgence étant de retourner se postillonner au visage dans nos sordides temples de l'économie de service.
 
+[[https://github.com/samuelhackwill/news/blob/main/media/6/mask.jpg]]
+
 En conclusion une image issue du très beau livre de Frank Rambert (architecte) sur les cimetières de guerre britanniques. Il y décrit un projet architectural colossal (on parle de plus de 2500 cimetières) initié après la première guerre mondiale pour enterrer les soldats du Commonwealth à proximité de là où ils étaient tombés en France et en Belgique. Les cimetières ont été conçus par une équipe de 4 architectes et sont des endroits très sobres et beaux (j'en ai visité quelques uns pendant ma résidence à Valenciennes). Comme le remarque justement l'auteur, on est loin des monuments français surchargés de symbolique guerrière ou nationaliste. On attend toujours un geste adapté et digne de la part de l'État français *5 pour soigner la mémoire de ceux qui sont décédé.e.s pendant la pandémie et dont les proches ont été forcé.e.s de renoncer à une cérémonie au nom du bien commun.
+
+[[https://github.com/samuelhackwill/news/blob/main/media/6/cemetary.jpg]]
+
 
 ## Histoires courtes d'action culturelle
 
 Comme vous le savez peut-être, j'ai travaillé ces six derniers mois sur une bande dessinée traitant de mon expérience d'action culturelle dans le Valenciennois en 2018-19. Hé bien je suis heureux de vous annoncer qu'elles sont imprimées et en voie d'être envoyées par la poste.
 
+[[https://github.com/samuelhackwill/news/blob/main/media/6/cahier.jpg]]
+
 Ce travail de looooongue haleine était pour moi l'occasion d'apprendre un nouveau workflow: ces dernières années j'ai surtout dessiné à la souris & au clavier, et bien que ça soit toujours pour moi une interface excitante et confortable à l'image, c'est aussi une technique de travail qui est assez lente. Afin d'essayer une nouvelle méthode, j'ai donc acheté un Ipad & un stylet d'occasion, avec lesquels j'ai essayé de me débrouiller. Au mois d'Avril, dans une bonne journée, j'arrivais à faire deux planches (4 pages).
+
+[[https://github.com/samuelhackwill/news/blob/main/media/6/car.PNG]]
+
 
 Au début, je pensais faire un fanzine, avec pas mal de textes écrits à la main, et une composition libre, avec des dessins à droite à gauche. Mais après avoir imprimé une première version du bouquin début février, et grâce aux regards acérés de mes colocataires, de ma mère et de Jacob qui était justement dans le coin à ce moment, j'ai décidé que c'était illisible et qu'il fallait quasiment tout jeter à la poubelle. J'ai recommencé en organisant mes pages en gaufrier (découpage régulier de la planche en cases). D'abord, je faisais un brouillon méga à l'arrache de ma planche, avec tous les textes, puis je faisais la planche "au propre" en m'appliquant un petit peu plus (doing my best lol). Je me rends compte en me relisant qu'on a l'impression que je vis avec mes colocs, ma mère et Jacob. Franchement j'aimerais trop mais en réalité toutes ces personnes ont lu mes brouillons à des moments différents et dans des espaces distincts.
 
+[[https://github.com/samuelhackwill/news/blob/main/media/6/avantapres.gif]]
+
+
 J'ai aussi fabriqué un site web from scratch *6, où vous pouvez lire la bd en intégralité (gratows), ou l'acheter si vous avez envie de dépenser du fric. Aussi, si vous faites partie des gens qui ont répondu à mon mail du mois de janvier, je vous enverrai comme promis votre exemplaire gratuit dans les jours qui viennent là (vous êtes une petite trentaine). Comme quoi vous avez vu y'a des avantages très concrets à lire cette newsletter hhuhuhu.
+
+[[https://github.com/samuelhackwill/news/blob/main/media/2/saucisse.PNG]]
+
 
 ## Quelques mots sur la CMT
 
