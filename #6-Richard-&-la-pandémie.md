@@ -59,7 +59,7 @@ Aussi je vous préviens que j'ai eu la flemme de mettre en place la moindre règ
 pour répondre au sondage ou juste mater les résultats, c'est ici
 	
 	
-![foo](https://raw.githubusercontent.com/samuelhackwill/news/main/media/6/stats.png "foo")
+![Les résultats du sondage montrent une grande disparité de revenus entres les participantes et participants.](https://raw.githubusercontent.com/samuelhackwill/news/main/media/6/stats.png "stats")
 	
 
 	
