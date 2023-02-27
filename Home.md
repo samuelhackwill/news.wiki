@@ -13,3 +13,5 @@ numéro 3, "La blague du ralenti", février 2018
 [numéro 6, "Richard & la pandémie", novembre 2020](https://github.com/samuelhackwill/news/wiki/%236-Richard-&-la-pand%C3%A9mie)
 
 [numéro 7, "Le crawler Paranoïde", mars 2021](https://github.com/samuelhackwill/news/wiki/%237-Le-crawler-Parano%C3%AFde)
+
+[numéro 8, "Le dernier coup de patate-pinceau", février 2023](https://github.com/samuelhackwill/news/wiki/%238-Le-dernier-coup-de-patate-pinceau)
