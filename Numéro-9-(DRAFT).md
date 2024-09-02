@@ -1,0 +1,1 @@
+woops les footnotes ne sont pas supported dans le wiki lol
